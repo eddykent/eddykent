@@ -34,7 +34,7 @@ I got into trading at university and have blown up a few small accounts since. T
 
 A quant developer role, building research tools, backtesters and the data plumbing behind them, in a team that enjoys arguing about whether an edge is real. Remote or hybrid; a couple of days a week in London works well. Based near Bristol, UK.
 
-### Off the clock
+### Hobbies
 
 Guitar (classic rock to metal), cooking (my dad is a regular and only slightly biased critic), astronomy (and far too many Brian Cox documentaries), and Renegade X, a community-run game I'd love to help develop one day.
 
